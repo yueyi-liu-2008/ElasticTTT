@@ -1,9 +1,9 @@
 # [\[AAAI 2027\] ElasticTTT: Prior-Preserving Test-Time Tuning for Video Editing](https://arxiv.org/abs/2607.21529)
 
 <div align="center">
-Yueyi Liu<sup>1*</sup>, Chi Zhang<sup>1*</sup>, Sen Cui<sup>2</sup>, Miao Liu<sup>1†</sup> <br>
+Yueyi Liu<sup>1,2*</sup>, Chi Zhang<sup>1*</sup>, Sen Cui<sup>1</sup>, Miao Liu<sup>1†</sup> <br>
 
-<sup>1</sup> College of AI, Tsinghua University &emsp; <sup>2</sup> Beijing Academy of Artificial Intelligence <br>
+<sup>1</sup> College of AI, Tsinghua University &emsp; <sup>2</sup> Xi'an Jiaotong University <br>
 (* Equal contribution, † Corresponding author)<br>
 
 </div>
@@ -118,10 +118,10 @@ If you have any comments or questions, feel free to open an issue in this [GitHu
 ## 📖 BibTex
 If you find ElasticTTT useful for your research, please consider citing our paper:
 ```bibtex
-@inproceedings{liu2027elasticttt,
+@article{liu2026elasticttt,
   title={ElasticTTT: Prior-Preserving Test-Time Tuning for Video Editing},
   author={Liu, Yueyi and Zhang, Chi and Cui, Sen and Liu, Miao},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
-  year={2027}
+  journal={arXiv preprint arXiv:2607.21529},
+  year={2026}
 }
 ```
